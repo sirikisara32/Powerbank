@@ -1,6 +1,5 @@
 Merci pour votre intérêt ! 🙏
-Veuillez confirmer :
-
+Veuillez confirmer
 Votre nom
 Votre quartier
 Votre disponibilité pour la livraison
